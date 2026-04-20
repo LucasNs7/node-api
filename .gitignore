@@ -1,0 +1,4 @@
+node_modules
+util.txt
+/generated/prisma
+.env
